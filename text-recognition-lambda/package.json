@@ -1,0 +1,11 @@
+{
+  "name": "text-recognition-function",
+  "version": "1.0.0",
+  "dependencies": {
+    "@google-cloud/vision": "^4.3.2",
+    "@google-cloud/translate": "^8.3.0"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
